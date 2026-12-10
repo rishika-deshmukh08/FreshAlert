@@ -308,7 +308,7 @@ FreshAlert provides a simple way to organize food inventory and quickly identify
 
 **Rishika Deshmukh**
 
-PGCP-BDA + PGCP-AI  
+PGCP-BDA   
 C-DAC
 
 ---
